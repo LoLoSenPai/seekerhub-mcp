@@ -1,0 +1,22 @@
+{
+  "name": "seekerhub-mcp",
+  "version": "0.2.0",
+  "description": "Local stdio MCP server for SeekerHub apps, builds and tester feedback",
+  "type": "module",
+  "bin": { "seekerhub-mcp": "index.mjs" },
+  "files": ["index.mjs", "server.mjs", "api.mjs", "images.mjs", "uploads.mjs", "README.md"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LoLoSenPai/seekerhub-mcp.git"
+  },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test"
+  },
+  "overrides": { "@hono/node-server": "~2.1.13" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "^4.3.6"
+  }
+}
